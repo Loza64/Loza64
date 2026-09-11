@@ -11,7 +11,7 @@
   <a href="https://api.whatsapp.com/send?phone=50376263182"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
   <a href="mailto:robertoloxa88@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://hub.docker.com/repository/docker/loza64"><img src="https://img.shields.io/badge/Docker_Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white" /></a>
-  <a href="https://drive.google.com/uc?export=download&id=1FPQEAy5akfA5Y59IMr3F5s1rDuA5ttUz"><img src="https://img.shields.io/badge/Descargar_CV-2ea44f?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
+  <a href="https://drive.google.com/file/d/1RnUZN6BOR_V6ER4yTFSvjK0TAUPWeVnT/view?usp=sharing"><img src="https://img.shields.io/badge/Descargar_CV-2ea44f?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
 </p>
 
 ---
