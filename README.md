@@ -167,7 +167,8 @@ uptime:      construyendo en producción desde 2025
 
 ```log
 [2026-10 → presente] Full Stack Engineer · ABC Bilingual School  ● en curso
-                     .NET Core · SQL Server · testing (xUnit) · Docker · AWS (aprendiendo)
+                     .NET Core · React · SQL Server · Docker · AWS (aprendiendo)
+                     testing: xUnit · Vitest · Playwright (e2e)
 
 [2026-05 → 2026-07]  Full Stack Developer · Fundación Quintanilla Amaya
                      Dashboard para salud, educación y medio ambiente.
