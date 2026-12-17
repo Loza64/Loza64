@@ -25,7 +25,8 @@ focus:       APIs escalables · arquitectura modular · seguridad (JWT + RBAC)
 languages:   TypeScript · JavaScript · Java · C# · Python
 also:        Instructor de Spring Boot avanzado
 learning:    AWS (nivel junior)
-status:      trabajando actualmente · disponible para servicios profesionales
+work:        Full Stack Engineer @ ABC Bilingual School
+status:      disponible para servicios profesionales
 uptime:      construyendo en producción desde 2025
 ```
 
@@ -165,6 +166,9 @@ uptime:      construyendo en producción desde 2025
 ### `root@loza64:~$ cat ./experiencia.log`
 
 ```log
+[2026-10 → presente] Full Stack Engineer · ABC Bilingual School  ● en curso
+                     .NET Core · SQL Server · testing (xUnit) · Docker · AWS (aprendiendo)
+
 [2026-05 → 2026-07]  Full Stack Developer · Fundación Quintanilla Amaya
                      Dashboard para salud, educación y medio ambiente.
 
@@ -248,7 +252,7 @@ Implementación del esquema de Documentos Tributarios Electrónicos (DTE) de El 
 
 ```bash
 root@loza64:~$ echo $STATUS
-> Trabajando actualmente · disponible para servicios profesionales.
+> Full Stack Engineer @ ABC Bilingual School · disponible para servicios profesionales.
 > Desarrollo web · APIs · integración de sistemas · software a medida. Escríbeme.
 root@loza64:~$ █
 ```
